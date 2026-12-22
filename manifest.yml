@@ -11,8 +11,8 @@ application:
 services:
   prompt-optimizer:
     # linshen/prompt-optimizer:2.2.1
-    # upstream: docker.io/linshen/prompt-optimizer:2.19.2
-    image: registry.lazycat.cloud/czyt/linshen/prompt-optimizer:78ac090599f7a08a
+    # upstream: docker.io/linshen/prompt-optimizer:2.19.3
+    image: registry.lazycat.cloud/czyt/linshen/prompt-optimizer:3a26038119c3fdc1
     environment:
       # nginx内部端口配置
       - NGINX_PORT=${NGINX_PORT:-80}
